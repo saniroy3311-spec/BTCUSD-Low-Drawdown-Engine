@@ -1,0 +1,4 @@
+delta-rest-client
+pandas
+numpy
+requests
